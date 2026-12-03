@@ -1,4 +1,5 @@
-<p align="center"><img src="logo.png" width="120" alt="Electron Client logo"></p>
+<p align="center"><img src="logo.png" width="120" alt="Electron Client app icon"></p>
+<p align="center"><img src="logo-wordmark.svg" width="320" alt="ELECTRON"></p>
 
 <h1 align="center">Electron Client</h1>
 <p align="center"><b>Your Minecraft. Your Client.</b><br>A custom launcher for Minecraft: Java Edition by EinfachLucaa</p>
@@ -14,6 +15,7 @@ Electron Client is an independent launcher for **Minecraft: Java Edition**. It i
 - **Modrinth integration**: mods, modpacks (.mrpack), resource packs and shaders with dependency resolution and SHA-512 verification.
 - **Performance presets** based on well-known open-source optimisation mods (no FPS promises).
 - **Server list** with live status (Server List Ping) and direct join.
+- **Own design system** (ELECTRON DesignKit) with dark and light theme, a 3D player preview and a local cosmetics try-on (purely visual, no gameplay advantage, no shop).
 
 ## How sign-in works
 1. The launcher opens the Microsoft sign-in page in the user's default browser.
@@ -22,10 +24,14 @@ Electron Client is an independent launcher for **Minecraft: Java Edition**. It i
 4. The Minecraft access token is only used to start the game the user owns. There is no backend server that receives user tokens.
 
 ## Screenshots
-![Home](screenshots/home-profile.png)
-![Profile content](screenshots/profile-content.png)
-![Mod browser](screenshots/browse.png)
+![Home](screenshots/home.png)
+![Mod browser](screenshots/mods.png)
+![Cosmetics try-on](screenshots/cosmetics.png)
 ![Server list](screenshots/servers.png)
+![Light theme](screenshots/home-light.png)
+
+## News
+Announcements shown in the launcher are published in [`news.json`](news.json).
 
 ## Notice
 Electron Client is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft. Minecraft is a trademark of Mojang AB. Mod data is provided by [Modrinth](https://modrinth.com).

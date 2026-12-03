@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "designkit-redesign-0-3",
+      "title": "Neues Design: ELECTRON DesignKit 1.0",
+      "summary": "Version 0.3.0 bringt ein neues Logo, ein eigenes DesignKit mit Dark- und Light-Theme und fünf Akzentfarben, eine neue Startseite mit 3D-Spielermodell, einen überarbeiteten Server-Browser und die Cosmetics-Anprobe mit fünf kostenlosen ELECTRON-Capes. Cosmetics sind rein optisch und im Spiel erst mit der künftigen ELECTRON-Mod sichtbar.",
+      "date": "2026-12-03",
+      "category": "update",
+      "pinned": true,
+      "image": "https://raw.githubusercontent.com/einfachlucaa/electron-client-info/main/screenshots/home.png",
+      "url": "https://github.com/einfachlucaa/electron-client-info"
+    }
+  ]
+}
