@@ -1,12 +1,22 @@
 {
   "items": [
     {
+      "id": "electron-client-release",
+      "title": "ELECTRON Client ist da – die Beta startet",
+      "summary": "Der ELECTRON Client ist jetzt in der geschlossenen Beta: ein eigener Launcher mit Instanzen und Mods von Modrinth, Freunden und Chat, Clips und Screenshots, eine eigene Mod mit HUD-Widgets, Emotes und Cosmetics, Minispiele und ein Shop mit Coins. Updates kommen automatisch und signiert. Cosmetics sind rein optisch und nur für Spieler sichtbar, die ebenfalls ELECTRON nutzen. Feedback und Fehler bitte direkt an uns – die Beta lebt davon.",
+      "date": "2026-12-05",
+      "category": "announcement",
+      "pinned": true,
+      "image": "https://raw.githubusercontent.com/einfachlucaa/electron-client-info/main/screenshots/launcher-release.png",
+      "url": "https://5-231-25-18.sslip.io"
+    },
+    {
       "id": "designkit-redesign-0-3",
       "title": "Neues Design: ELECTRON DesignKit 1.0",
       "summary": "Version 0.3.0 bringt ein neues Logo, ein eigenes DesignKit mit Dark- und Light-Theme und fünf Akzentfarben, eine neue Startseite mit 3D-Spielermodell, einen überarbeiteten Server-Browser und die Cosmetics-Anprobe mit fünf kostenlosen ELECTRON-Capes. Cosmetics sind rein optisch und im Spiel erst mit der künftigen ELECTRON-Mod sichtbar.",
       "date": "2026-12-03",
       "category": "update",
-      "pinned": true,
+      "pinned": false,
       "image": "https://raw.githubusercontent.com/einfachlucaa/electron-client-info/main/screenshots/home.png",
       "url": "https://github.com/einfachlucaa/electron-client-info"
     }
